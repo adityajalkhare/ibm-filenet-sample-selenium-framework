@@ -1,0 +1,10 @@
+target/
+logs/
+*.log
+.idea/
+*.iml
+.DS_Store
+.classpath
+.project
+.settings/
+**/config-*-local.properties

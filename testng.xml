@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Filenet Automation Suite" verbose="1">
+    <test name="App1 Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.App1TestRunner"/>
+        </classes>
+    </test>
+    <test name="App2 Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.App2TestRunner"/>
+        </classes>
+    </test>
+    <test name="Unified Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.UnifiedTestRunner"/>
+        </classes>
+    </test>
+    <test name="Pre-flight Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.PreFlightTestRunner"/>
+        </classes>
+    </test>
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.SmokeTestRunner"/>
+        </classes>
+    </test>
+    <test name="Regression Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.RegressionTestRunner"/>
+        </classes>
+    </test>
+    <test name="Functional Tests">
+        <classes>
+            <class name="com.filenet.automation.runners.FunctionalTestRunner"/>
+        </classes>
+    </test>
+</suite>
